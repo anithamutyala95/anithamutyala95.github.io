@@ -1,0 +1,41 @@
+:root{--bg:#fff;--band:#F1F6F5;--card:#fff;--ink:#14211F;--soft:#4A5B58;--line:#D5E0DE;--accent:#0B5A55;--on:#fff;--hot:#E07A3F}
+@media(prefers-color-scheme:dark){:root{--bg:#101716;--band:#15201E;--card:#1B2826;--ink:#EEF4F3;--soft:#A9BAB7;--line:#2C3C39;--accent:#7FD1C7;--on:#0C1D1B;--hot:#F0965F}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--card);padding:8px 14px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--on);font-weight:700;font-size:14px;text-decoration:none}
+.links{display:flex;align-items:center;gap:26px;font-size:15px}.links a:not(.btn){text-decoration:none;color:var(--soft)}.links a:not(.btn):hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:12px;background:var(--accent);color:var(--on);font-weight:600;text-decoration:none;border:1.5px solid var(--accent)}
+.btn.small{min-height:36px;padding:0 16px;border-radius:10px}.btn.ghost{background:none;color:var(--accent)}.btn:hover{opacity:.88}
+.hero{background:var(--band);padding:96px 0 72px}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.04;letter-spacing:-.03em}
+.lead{max-width:680px;margin-top:22px;font-size:clamp(20px,2.6vw,25px);line-height:1.42;color:var(--soft)}.lead strong{color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.glance{margin-top:56px;border-top:1px solid var(--line)}
+.glance div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}
+section,footer{padding:88px 0}
+.band{background:var(--band)}
+h2{font-size:clamp(30px,4.4vw,42px);line-height:1.12;letter-spacing:-.02em}
+.intro{margin-top:12px;color:var(--soft);max-width:640px}
+.job{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:34px 0;border-bottom:1px solid var(--line)}.job:last-child{border:0;padding-bottom:0}
+.when{color:var(--soft);font-size:15px}.job h3{font-size:21px;line-height:1.3}.org{color:var(--accent);font-weight:600}.next{margin-top:18px}
+.job ul{margin-top:12px;padding-left:20px}.job li{margin:7px 0}.job li::marker{color:var(--hot)}
+.group{margin:44px 0 18px;font-size:19px}.group+.intro{margin-top:-8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card svg{display:block;width:100%;height:auto;margin-bottom:18px;border-radius:10px;background:var(--band)}
+.tag{font-size:14px;color:var(--soft)}.card h4{margin:4px 0 10px;font-size:19px;line-height:1.3}.card p:not(.tag){font-size:16px;line-height:1.5}.card p+p:not(.result){color:var(--soft)}.result{font-weight:600;margin-bottom:8px}
+.line{fill:none;stroke:var(--soft);stroke-width:2;opacity:.6}.dot{fill:var(--accent)}.hot{fill:var(--hot)}.hole{fill:var(--band)}.tick{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px;margin-top:34px}.skills h3{font-size:18px;margin-bottom:12px}
+.skills ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.skills li{padding:5px 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:var(--card)}
+footer{background:var(--band)}footer p:not(.cta){margin-top:10px;color:var(--soft)}
+@media(max-width:860px){.cards,.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){body{font-size:16px}.wrap{padding:0 20px}.hero{padding:60px 0 48px}section,footer{padding:60px 0}.links{gap:16px}.links a[href="#skills"]{display:none}.cards,.skills{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:8px}.when br{display:none}.when{display:flex;gap:10px;flex-wrap:wrap}.glance div{grid-template-columns:96px 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
